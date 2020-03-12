@@ -1,5 +1,5 @@
 Welcome to the hanger wiki!
-![](docs/forgotmypassword.gif)
+![](https://github.com/FelipeDuarteFerreira/hanger/docs/forgotmypassword.gif)
 Teste 
 Teste
 Teste
